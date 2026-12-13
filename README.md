@@ -18,3 +18,4 @@
 - There is no login, so identity is not verified. Compare the CSV against your class list before submitting.
 - Never put the admin key in index.html. It lives only in Vercel's environment variables.
 # EXAM_DATE_CHANGE
+# EXAM_DATE_CHANGE
